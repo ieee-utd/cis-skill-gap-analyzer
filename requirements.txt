@@ -2,4 +2,5 @@ python-dotenv
 pdfplumber
 pytest
 google-genai
+spacy
 python-docx
