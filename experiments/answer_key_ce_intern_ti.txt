@@ -1,0 +1,24 @@
+C
+C++
+Embedded Systems
+Firmware Development
+Microcontrollers
+Computer Architecture
+Digital Logic Design
+UART
+SPI
+I2C
+GPIO
+RTOS | Preferred
+Logic Analyzers | Preferred
+Oscilloscopes | Preferred
+JTAG | Preferred
+SWD | Preferred
+Assembly | Preferred
+ARM Cortex-M | Preferred
+Verilog | Preferred
+SystemVerilog | Preferred
+Raspberry Pi | Preferred
+Arduino | Preferred
+STM32 | Preferred
+PCB Design | Preferred

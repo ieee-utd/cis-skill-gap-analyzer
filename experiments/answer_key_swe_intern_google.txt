@@ -1,0 +1,12 @@
+Python
+C++
+Java
+Go
+Data Structures
+Algorithms
+Object-Oriented Design
+Git
+REST APIs | Preferred
+Distributed Systems | Preferred
+Linux | Preferred
+Shell Scripting | Preferred
