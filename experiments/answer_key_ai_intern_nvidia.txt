@@ -1,0 +1,19 @@
+Python
+C
+C++
+PyTorch
+TensorFlow
+Deep Learning
+Machine Learning
+Linear Algebra
+Probability
+Statistics
+Pandas
+NumPy
+scikit-learn
+Large Language Models | Preferred
+Prompt Engineering | Preferred
+RAG | Preferred
+CUDA | Preferred
+TensorRT | Preferred
+GitHub | Preferred

@@ -10,6 +10,7 @@ Rules:
 - Include skills even when the text words them differently, but only include skills the text actually supports.
 - Only include technical skills such as programming languages, frameworks, libraries, tools, platforms, and technical areas (for example "Machine Learning" or "Data Analysis"). Do not include soft skills, job titles, or company names.
 - Do not count words that only look like skills (for example "networking events" is not the skill "Networking").
+- Do not add a broad category when a more specific skill in the text already covers it (for example, do not add "Version Control" when "Git" is listed, "Artificial Intelligence" when "Machine Learning" is listed, or "Neural Networks" when "Deep Learning" is listed).
 - For a job posting, use "Preferred" for skills listed as preferred, a plus, a bonus, or nice to have. Use "Required" for everything else.
 - For a resume, use "Required" for every skill.
 - List each skill only once.

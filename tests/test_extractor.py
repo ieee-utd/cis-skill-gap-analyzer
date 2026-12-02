@@ -116,3 +116,19 @@ def test_unknown_requirement_type_becomes_required():
         {"name": "docker", "requirement_type": "Required"},
         {"name": "git", "requirement_type": "Preferred"},
     ]
+
+
+def test_prompt_tells_llm_to_skip_broad_categories(monkeypatch):
+    # AB#21: the LLM added "Version Control" next to "Git" and similar
+    # umbrella terms, which would show up as fake missing skills.
+    sent = {}
+
+    def capture(prompt):
+        sent["prompt"] = prompt
+        return '[{"name": "Git", "requirement_type": "Required"}]'
+
+    monkeypatch.setattr(extractor, "ask_llm", capture)
+    result = extractor.extract_skills("Experience with Git and version control workflows.")
+    assert "Do not add a broad category" in sent["prompt"]
+    assert '"Version Control" when "Git" is listed' in sent["prompt"]
+    assert result == [{"name": "git", "requirement_type": "Required"}]
